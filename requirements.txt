@@ -1,0 +1,11 @@
+flask
+flask-cors
+flask-jwt-extended
+transformers
+scikit-learn
+requests
+torch
+requests
+wikipedia-api
+google-generativeai
+gunicorn
